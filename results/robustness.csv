@@ -1,0 +1,5 @@
+encoder,validation_condition,val_mse,val_mae
+ResNet18,clean,0.0058091725,0.0408547185
+DINOv2 ViT-S/14,clean,0.0036134652,0.0298006907
+ResNet18,brightness x0.6,0.0106226700,0.0595438400
+DINOv2 ViT-S/14,brightness x0.6,0.0104693300,0.0705813400

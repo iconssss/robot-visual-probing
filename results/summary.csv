@@ -1,0 +1,8 @@
+encoder,input,train_fraction,train_episodes,val_mse,val_mae,encoder_latency_ms,peak_vram_mb,notes
+State only,state,1.0,16,0.0030310873,0.0217794012,,,No visual encoder; diagnostic baseline
+ResNet18,image only,1.0,16,0.0100455135,0.0513522960,,,Frozen ImageNet ResNet18
+ResNet18,image + state,1.0,16,0.0058091725,0.0408547185,,,Frozen ImageNet ResNet18
+DINOv2 ViT-S/14,image only,1.0,16,0.0289699528,0.1080664400,,,Frozen DINOv2 ViT-S/14
+DINOv2 ViT-S/14,image + state,1.0,16,0.0036134652,0.0298006907,,,Frozen DINOv2 ViT-S/14
+ResNet18,image + state; temporal mean-4,1.0,16,0.0066323400,0.0444916000,,,Exploratory; naive four-frame feature mean
+DINOv2 ViT-S/14,image + state; temporal mean-4,1.0,16,0.0042028300,0.0341198000,,,Exploratory; naive four-frame feature mean

@@ -1,0 +1,11 @@
+# Resolve/install only in a new visual-probing environment after approval.
+torch
+torchvision
+numpy
+pyyaml
+matplotlib
+pandas
+pyarrow
+huggingface_hub
+transformers
+av

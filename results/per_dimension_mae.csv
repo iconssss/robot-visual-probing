@@ -1,0 +1,29 @@
+encoder,input,dimension,mae
+ResNet18,image + state,0,0.0037765
+ResNet18,image + state,1,0.0213337
+ResNet18,image + state,2,0.0176186
+ResNet18,image + state,3,0.0129541
+ResNet18,image + state,4,0.0317940
+ResNet18,image + state,5,0.0160880
+ResNet18,image + state,6,0.0909670
+ResNet18,image + state,7,0.0171350
+ResNet18,image + state,8,0.0322170
+ResNet18,image + state,9,0.0295740
+ResNet18,image + state,10,0.0358910
+ResNet18,image + state,11,0.0621260
+ResNet18,image + state,12,0.0670610
+ResNet18,image + state,13,0.1334310
+DINOv2 ViT-S/14,image + state,0,0.0012604
+DINOv2 ViT-S/14,image + state,1,0.0234278
+DINOv2 ViT-S/14,image + state,2,0.0141223
+DINOv2 ViT-S/14,image + state,3,0.0059245
+DINOv2 ViT-S/14,image + state,4,0.0120878
+DINOv2 ViT-S/14,image + state,5,0.0047366
+DINOv2 ViT-S/14,image + state,6,0.0923235
+DINOv2 ViT-S/14,image + state,7,0.0102718
+DINOv2 ViT-S/14,image + state,8,0.0211440
+DINOv2 ViT-S/14,image + state,9,0.0181468
+DINOv2 ViT-S/14,image + state,10,0.0251700
+DINOv2 ViT-S/14,image + state,11,0.0257774
+DINOv2 ViT-S/14,image + state,12,0.0484505
+DINOv2 ViT-S/14,image + state,13,0.1143661

@@ -1,0 +1,27 @@
+experiment:
+  name: resnet18_vs_dinov2_vits14_action_probe
+  seed: 42
+  task: single_step_action_regression
+data:
+  source: lerobot/aloha_sim_transfer_cube_human@6a43d500f101255823a9d2b9dc244eeb01a2cd31
+  subset_policy: 20_complete_episodes_every_5_frames
+  split: episode_level
+  validation_episodes: [1, 5, 11, 17]
+  image_key: observation.images.top
+  state_key: observation.state
+  action_key: action
+  max_feature_cache_bytes: 524288000
+  feature_mode: frozen_feature_cache_under_500mb
+model:
+  frozen: true
+  backbones: [resnet18_imagenet, dinov2_vits14_official]
+  state_encoder: raw_normalized
+  probe_hidden_dims: [512, 256]
+  activation: GELU
+training:
+  optimizer: AdamW
+  learning_rate: 0.0003
+  # Batch size was not preserved in the aggregate handoff; do not infer it.
+  batch_size: not_recorded_in_aggregate_handoff
+  max_steps: 1200
+  dtype: fp32
